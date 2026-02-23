@@ -24,6 +24,9 @@ Month, Product, Revenue
 ## How to Run
 Install dependency:
 pip install pandas
+<img width="476" height="76" src="https://github.com/user-attachments/assets/7eccf1ff-d94b-4795-9494-09e5ee966afd" />
 
 Run:
 python sales_analyzer.py
+
+
